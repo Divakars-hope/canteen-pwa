@@ -1,0 +1,26 @@
+{
+  "name": "CampusBite — Central College Canteen",
+  "short_name": "CampusBite",
+  "description": "Order freshly prepared college canteen food and snacks with scheduled pickup slots.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAFAF9",
+  "theme_color": "#C2410C",
+  "categories": ["food", "education", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
